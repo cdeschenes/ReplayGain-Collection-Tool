@@ -1,7 +1,6 @@
-# Ignore local environment files
-.env
-.env.*
-!.env.example
+# Local config (contains paths/secrets)
+config.toml
 .DS_Store
-__pycache__/*
+__pycache__/
+*.pyc
 replaygain.log

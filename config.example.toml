@@ -1,0 +1,29 @@
+# ReplayGain Collection Tool — configuration
+# Copy this file to config.toml and edit the values below.
+
+# Path or executable name for the rsgain binary (required).
+rsgain_location = "~/bin/rsgain"
+
+# Root folder of the music library, laid out as Artist/Album (required).
+music_root = "/Volumes/NAS/Media/Music/Music_Server"
+
+# Where detailed debug logs are written (required).
+log_file = "./replaygain.log"
+
+# Override ALL default rsgain arguments with a custom string.
+# Leave empty to use auto-detected defaults:
+#   album mode, -23 LUFS, true peak, clip-protect, ReplayGain v2
+rsgain_args = ""
+
+# Comma-separated extensions (without dots), or a TOML array.
+# Leave empty to auto-detect from rsgain --help.
+# Examples:
+#   include_ext = "flac,mp3,m4a,ogg,opus,wav,wv,aiff,aif,ape"
+#   include_ext = ["flac", "mp3", "m4a"]
+include_ext = ""
+
+# Number of parallel workers. Leave unset or 0 to use CPU thread count.
+# workers = 4
+
+# Set to true to log commands without executing rsgain.
+dry_run = false

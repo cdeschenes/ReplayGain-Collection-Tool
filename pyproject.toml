@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "apply-replaygain"
+version = "1.0.0"
+description = "Scan a music library and apply album-level ReplayGain tags via rsgain."
+requires-python = ">=3.11"
+dependencies = [
+    "mutagen>=1.47",
+    "tqdm>=4.66",
+]
+
+[project.scripts]
+apply-replaygain = "apply_replaygain.cli:main"
